@@ -1,7 +1,7 @@
 The server can generate a beacon file for persons with a GND ID.
 It is used for the GND and other LOD services.
 
-#Running
+# Running
 
 To generate the beacon file just run the script `python generate_beacon.py`.
 
