@@ -9,8 +9,9 @@ Libraries needed:
 * json
 * SPARQLWrapper
 
-# Trubleshoot
+# Troubleshoot
 Make sure SPARQL and the SPARQL-Endpoint is running (`https://data.judaicalink.org/sparql/query`).
 Check the console output.
 It the counter does not count up there is an issue with the akhi Javascript library.
 It the folder correct? `./layouts/partials/`. Is the partial included in Hugo?
+Is the output folder correct and writable?
